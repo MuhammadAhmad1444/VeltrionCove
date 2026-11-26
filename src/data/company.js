@@ -3,7 +3,7 @@
 export const COMPANY = {
   name: 'Veltrion Cove Ltd',
   brand: 'Veltrion Cove',
-  number: '',
+  number: '17604144',
   street: 'Office 2307, 60 Tottenham Court Road',
   area: 'Fitzrovia',
   city: 'London',
