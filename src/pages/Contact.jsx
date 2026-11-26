@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Mail, Phone, MapPin, Clock } from 'lucide-react'
+import { Mail, Phone, MapPin, Clock, Building2 } from 'lucide-react'
 import PageHeader, { useTitle } from '../components/PageHeader'
 import { COMPANY } from '../data/company'
 
@@ -24,6 +24,7 @@ export default function Contact() {
     { icon: Phone, label: 'Telephone', value: COMPANY.phone, href: COMPANY.phoneHref },
     { icon: MapPin, label: 'Office', value: COMPANY.address },
     { icon: Clock, label: 'Opening hours', value: COMPANY.hours },
+    ...(COMPANY.number ? [{ icon: Building2, label: 'Company number', value: `${COMPANY.number} (registered in England and Wales)` }] : []),
   ]
 
   return (
